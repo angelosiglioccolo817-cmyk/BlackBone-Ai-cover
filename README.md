@@ -1,4 +1,4 @@
-# BlackBone VoiceCover
+# BlackBone Cover
 Cover vocali con l'intelligenza artificiale, tutto in locale sul tuo PC.
 
 ## Cosa fa
@@ -19,8 +19,8 @@ Cover vocali con l'intelligenza artificiale, tutto in locale sul tuo PC.
 
 | File | Descrizione |
 |------|-------------|
-| BlackBoneVoiceCoverAI-Installer.exe | Installer .exe  |
-| BlackBoneVoiceCoverAI-Source.zip | Codice sorgente completo, nessun exe, nessun problema antivirus |
+| BlackBoneCoverAI-Installer.exe | Installer .exe  |
+| BlackBoneCoverAI-Source.zip | Codice sorgente completo, nessun exe, nessun problema antivirus |
 
 ## Supporto
 
@@ -67,12 +67,9 @@ python -m pip install -r requirements.txt
 # 2. Avvia l'app
 python desktop_app.py
 ```
-
-Oppure usa `start_windows.bat` su Windows.
-
 ## Configurazione WanGP
 
-Prima di tutto crea un **.venv** nella cartella di **Wan2GP** se non ci sta già facendo:
+Prima di tutto crea un **.venv** nella cartella di **Wan2GP**, se non ci sta già, facendo:
 
 ```powershell
 # 1. cd nella cartella di wan2gp es.
