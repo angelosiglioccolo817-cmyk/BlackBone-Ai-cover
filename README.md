@@ -1,4 +1,4 @@
-# BlackBone Cover
+# BlackBone Cover AI
 Cover vocali con l'intelligenza artificiale, tutto in locale sul tuo PC.
 
 ## Cosa fa
